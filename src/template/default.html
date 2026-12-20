@@ -9,6 +9,8 @@
                 <link href="/media/favicon/rando2.gif" rel="icon" type="img/x-icon">
                 ${ data.style }
                 <link href="/css/style.css?v=${ tacs.cssHashes['/css/style.css'] }" rel="stylesheet">
+                <meta property="og:title" content="${ data.title }">
+                <meta property="og:description" content="${ data.description }">
                 
                 ${ (() => {
                         const styles = data.extraStyles;
